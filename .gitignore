@@ -1,0 +1,23 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.venv/
+venv/
+.env
+
+Bioasq-TS-Guessing/contamination_analysis_result.json
+*/reports/*.json
+MedMCQA-MELD方法/results/*.json
+
+# Local benchmark data files are kept out of the public GitHub showcase.
+Bioasq-TS-Guessing/*.json
+Bioasq-任务BioNNE_语义重叠/*.txt
+MedMCQA-MELD方法/*.json
+MedQA_精确重叠/*.jsonl
+MedMCQA_精确重叠/*.json
+MMLU_精确重叠/*.csv
+MMLU-Pro_精确重叠/*.csv
+
+.DS_Store
+Thumbs.db
